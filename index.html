@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- container todo list -->
+  <div id="todo-container">
+    <!-- todo list header -->
+    <div id="header">
+      <h1>To Do List</h1>
+    </div>
+    <div>
+      <!-- inputan buat typing task kita -->
+      <input class="input-task" id="input-box" type="text" placeholder="Type your task">
+      <!-- button buat nambahin task ke task list -->
+      <button id="input-button" onclick="addTask()">Add Task</button>
+    </div>
+    <!-- container buat showing list task kita -->
+    <h2>Task Lists</h2>
+    <ul id="list-container"></ul>
+    <hr>
+      <div class="counter-container">
+        <div id="task-counter">
+          <p>Completed: <span id="completed-counter">0</span> | Uncompleted: <span id="uncompleted-counter">0</span></p>
+        </div>
+      </div>
+  </div>
+
+  <!-- link buat ke file javascript -->
+  <script src="/main.js"></script>
+</body>
+</html>
